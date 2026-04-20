@@ -1,0 +1,6 @@
+PyOpenGL 
+PyOpenGL_accelerate 
+pygame 
+numpy 
+Pillow
+requests

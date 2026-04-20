@@ -1,0 +1,18 @@
+ {
+    "Dhaka": {"lat": 23.8103, "lon": 90.4125, "val": 0.5, "status": "Online"},
+    "New York": {"lat": 40.7128, "lon": -74.0060, "val": 0.4, "status": "Warning"},
+    "London": {"lat": 51.5074, "lon": -0.1278, "val": 0.3, "status": "Online"},
+    "Tokyo": {"lat": 35.6762, "lon": 139.6503, "val": 0.6, "status": "Online"},
+    "Sydney": {"lat": -33.8688, "lon": 151.2093, "val": 0.2, "status": "Offline"},
+    "Dubai": {"lat": 25.2048, "lon": 55.2708, "val": 0.45, "status": "Online"},
+    "Paris": {"lat": 48.8566, "lon": 2.3522, "val": 0.35, "status": "Warning"},
+    "Singapore": {"lat": 1.3521, "lon": 103.8198, "val": 0.55, "status": "Online"},
+    "Cape Town": {"lat": -33.9249, "lon": 18.4241, "val": 0.25, "status": "Online"},
+    "Rio de Janeiro": {"lat": -22.9068, "lon": -43.1729, "val": 0.3, "status": "Offline"},
+    
+    "Berlin": {"lat": 52.5200, "lon": 13.4050, "val": 0.4, "status": "Online"},
+    "Mumbai": {"lat": 19.0760, "lon": 72.8777, "val": 0.65, "status": "Online"},
+    "Seoul": {"lat": 37.5665, "lon": 126.9780, "val": 0.7, "status": "Warning"},
+    "Moscow": {"lat": 55.7558, "lon": 37.6173, "val": 0.3, "status": "Online"},
+    "Toronto": {"lat": 43.6532, "lon": -79.3832, "val": 0.45, "status": "Online"}
+}
